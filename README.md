@@ -10,9 +10,9 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 2nd Year B.Tech Data Science Student
+- 🎓 3rd Year B.Tech Data Science Student
 - 📊 Working on real-world Data Analytics and Data Science projects
-- 🌱 Currently learning DSA, Web Development, Machine Learning and UI/UX
+- 🌱 Currently learning DSA, , Machine Learning and Deep learning ,Robotics
 - 🔬 Interested in Research, Data Analytics and Product Thinking
 - 🏆 Winner of Inter College Science Exhibition (Robotics & Automation)
 - 🤝 Member of the Promotional Team at College E-Cell
@@ -24,7 +24,7 @@
 
 - A Data Science portfolio with real-world datasets
 - Placement preparation through DSA and Java
-- Web development projects for internships
+- ChatBot projects for internships
 - Research-oriented projects and mini case studies
 
 ---
@@ -32,14 +32,10 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,excel,html,css,js,mysql,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,java,excel,html,css,js,mysql,git,github,vscode" />
 </p>
 
-### Currently Exploring
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,PowerBI,figma" />
-</p>
 
 ---
 
