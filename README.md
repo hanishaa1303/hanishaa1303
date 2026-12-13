@@ -46,8 +46,8 @@
 | Project | Description |
 |--------|--------|
  (https://github.com/hanishaa1303/StudentDesk--A-Secure-Unified-Service-Portal-)  |A unified student services portal designed to digitize academic administration, scholarship processes, certificate requests, and departmental No-Dues workflows at IPS Academy, Indore.|
- (https://github.com/hanishaa1303/Data-Analytics-Projects-IS2) | 📊 Data Analyst Real World Projects | Analysis of datasets using Python, Pandas and visualization |
- (https://github.com/hanishaa1303/Data-Analytics-Projects-IS1) | 📊 Data Analyst Real World Projects | Analysis of datasets using Python, Pandas and visualization |
+ (https://github.com/hanishaa1303/Data-Analytics-Projects-IS2)  | Analysis of datasets using Python, Pandas and visualization |
+ (https://github.com/hanishaa1303/Data-Analytics-Projects-IS1)  | Analysis of datasets using Python, Pandas and visualization |
 
 ---
 
